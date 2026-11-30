@@ -2,14 +2,14 @@
   {
     "path": "/slimbootloader/slimbootloader",
     "title": "Overview",
-    "count": 376,
-    "uniques": 147
+    "count": 364,
+    "uniques": 145
   },
   {
     "path": "/slimbootloader/slimbootloader/pulls",
     "title": "/pulls",
-    "count": 363,
-    "uniques": 48
+    "count": 324,
+    "uniques": 49
   },
   {
     "path": "/slimbootloader/slimbootloader/pull/2915",
@@ -20,8 +20,8 @@
   {
     "path": "/slimbootloader/slimbootloader/tree/master",
     "title": "/tree/master",
-    "count": 54,
-    "uniques": 30
+    "count": 53,
+    "uniques": 29
   },
   {
     "path": "/slimbootloader/slimbootloader/commits/master",
@@ -42,15 +42,9 @@
     "uniques": 17
   },
   {
-    "path": "/slimbootloader/slimbootloader/tree/master/BootloaderCorePkg",
-    "title": "/tree/master/BootloaderCorePkg",
-    "count": 23,
-    "uniques": 12
-  },
-  {
     "path": "/slimbootloader/slimbootloader/issues",
     "title": "/issues",
-    "count": 21,
+    "count": 22,
     "uniques": 11
   },
   {
@@ -58,5 +52,11 @@
     "title": "/pull/2901",
     "count": 21,
     "uniques": 5
+  },
+  {
+    "path": "/slimbootloader/slimbootloader/tree/master/BootloaderCorePkg",
+    "title": "/tree/master/BootloaderCorePkg",
+    "count": 20,
+    "uniques": 11
   }
 ]
