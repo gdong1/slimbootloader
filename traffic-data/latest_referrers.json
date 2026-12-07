@@ -2,7 +2,7 @@
   {
     "referrer": "github.com",
     "count": 151,
-    "uniques": 50
+    "uniques": 51
   },
   {
     "referrer": "Google",
@@ -10,14 +10,14 @@
     "uniques": 26
   },
   {
-    "referrer": "slimbootloader.github.io",
-    "count": 12,
-    "uniques": 10
+    "referrer": "Bing",
+    "count": 14,
+    "uniques": 8
   },
   {
-    "referrer": "Bing",
-    "count": 7,
-    "uniques": 7
+    "referrer": "slimbootloader.github.io",
+    "count": 13,
+    "uniques": 11
   },
   {
     "referrer": "yandex.ru",
@@ -35,17 +35,17 @@
     "uniques": 1
   },
   {
+    "referrer": "basicinputoutput.com",
+    "count": 2,
+    "uniques": 2
+  },
+  {
     "referrer": "tianocore.org",
     "count": 2,
     "uniques": 2
   },
   {
     "referrer": "4pda.to",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "referrer": "basicinputoutput.com",
     "count": 1,
     "uniques": 1
   }
