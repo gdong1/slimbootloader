@@ -2,20 +2,20 @@
   {
     "path": "/slimbootloader/slimbootloader",
     "title": "Overview",
-    "count": 361,
-    "uniques": 134
+    "count": 355,
+    "uniques": 126
   },
   {
     "path": "/slimbootloader/slimbootloader/pulls",
     "title": "/pulls",
-    "count": 281,
-    "uniques": 48
+    "count": 263,
+    "uniques": 49
   },
   {
     "path": "/slimbootloader/slimbootloader/commits/master",
     "title": "/commits/master",
-    "count": 55,
-    "uniques": 23
+    "count": 53,
+    "uniques": 20
   },
   {
     "path": "/slimbootloader/slimbootloader/pull/2927",
@@ -26,37 +26,37 @@
   {
     "path": "/slimbootloader/slimbootloader/tree/master/Platform",
     "title": "/tree/master/Platform",
-    "count": 46,
+    "count": 44,
     "uniques": 23
-  },
-  {
-    "path": "/slimbootloader/slimbootloader/pull/2915",
-    "title": "/pull/2915",
-    "count": 36,
-    "uniques": 15
   },
   {
     "path": "/slimbootloader/slimbootloader/tree/master",
     "title": "/tree/master",
-    "count": 31,
+    "count": 32,
     "uniques": 14
   },
   {
     "path": "/slimbootloader/slimbootloader/issues",
     "title": "/issues",
-    "count": 29,
-    "uniques": 14
+    "count": 28,
+    "uniques": 13
+  },
+  {
+    "path": "/slimbootloader/slimbootloader/pull/2915",
+    "title": "/pull/2915",
+    "count": 28,
+    "uniques": 12
   },
   {
     "path": "/slimbootloader/slimbootloader/pull/2908",
     "title": "/pull/2908",
-    "count": 22,
-    "uniques": 9
+    "count": 25,
+    "uniques": 8
   },
   {
-    "path": "/slimbootloader/slimbootloader/pull/2892",
-    "title": "/pull/2892",
+    "path": "/slimbootloader/slimbootloader/tree/master/Silicon",
+    "title": "/tree/master/Silicon",
     "count": 20,
-    "uniques": 8
+    "uniques": 13
   }
 ]

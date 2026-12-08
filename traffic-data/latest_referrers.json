@@ -1,28 +1,28 @@
 [
   {
     "referrer": "github.com",
-    "count": 151,
-    "uniques": 51
+    "count": 132,
+    "uniques": 48
   },
   {
     "referrer": "Google",
-    "count": 31,
-    "uniques": 26
+    "count": 27,
+    "uniques": 23
   },
   {
     "referrer": "Bing",
-    "count": 14,
+    "count": 15,
     "uniques": 8
   },
   {
     "referrer": "slimbootloader.github.io",
-    "count": 13,
-    "uniques": 11
+    "count": 9,
+    "uniques": 9
   },
   {
     "referrer": "yandex.ru",
-    "count": 5,
-    "uniques": 2
+    "count": 6,
+    "uniques": 1
   },
   {
     "referrer": "groups.io",
@@ -40,9 +40,9 @@
     "uniques": 2
   },
   {
-    "referrer": "tianocore.org",
+    "referrer": "premiersupport.intel.com",
     "count": 2,
-    "uniques": 2
+    "uniques": 1
   },
   {
     "referrer": "4pda.to",
