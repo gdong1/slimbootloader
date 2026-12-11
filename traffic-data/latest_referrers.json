@@ -1,18 +1,18 @@
 [
   {
     "referrer": "github.com",
-    "count": 134,
-    "uniques": 48
+    "count": 130,
+    "uniques": 46
   },
   {
     "referrer": "Google",
-    "count": 27,
-    "uniques": 23
+    "count": 28,
+    "uniques": 24
   },
   {
     "referrer": "Bing",
-    "count": 15,
-    "uniques": 8
+    "count": 14,
+    "uniques": 7
   },
   {
     "referrer": "slimbootloader.github.io",
@@ -21,22 +21,7 @@
   },
   {
     "referrer": "yandex.ru",
-    "count": 6,
-    "uniques": 1
-  },
-  {
-    "referrer": "search.brave.com",
-    "count": 3,
-    "uniques": 2
-  },
-  {
-    "referrer": "groups.io",
-    "count": 3,
-    "uniques": 1
-  },
-  {
-    "referrer": "intel.com",
-    "count": 3,
+    "count": 7,
     "uniques": 1
   },
   {
@@ -47,6 +32,21 @@
   {
     "referrer": "premiersupport.intel.com",
     "count": 2,
+    "uniques": 1
+  },
+  {
+    "referrer": "search.brave.com",
+    "count": 2,
+    "uniques": 1
+  },
+  {
+    "referrer": "4pda.to",
+    "count": 1,
+    "uniques": 1
+  },
+  {
+    "referrer": "graviton-git.3l.ru",
+    "count": 1,
     "uniques": 1
   }
 ]
