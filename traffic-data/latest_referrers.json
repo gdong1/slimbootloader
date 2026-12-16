@@ -1,8 +1,8 @@
 [
   {
     "referrer": "github.com",
-    "count": 144,
-    "uniques": 55
+    "count": 112,
+    "uniques": 46
   },
   {
     "referrer": "Google",
@@ -11,26 +11,26 @@
   },
   {
     "referrer": "Bing",
-    "count": 13,
-    "uniques": 6
+    "count": 14,
+    "uniques": 7
   },
   {
     "referrer": "yandex.ru",
-    "count": 8,
+    "count": 9,
     "uniques": 1
   },
   {
-    "referrer": "slimbootloader.github.io",
-    "count": 3,
+    "referrer": "chatgpt.com",
+    "count": 4,
     "uniques": 3
   },
   {
-    "referrer": "chatgpt.com",
+    "referrer": "safe.menlosecurity.com",
     "count": 3,
     "uniques": 2
   },
   {
-    "referrer": "basicinputoutput.com",
+    "referrer": "slimbootloader.github.io",
     "count": 2,
     "uniques": 2
   },
@@ -40,13 +40,13 @@
     "uniques": 1
   },
   {
-    "referrer": "premiersupport.intel.com",
+    "referrer": "search.brave.com",
     "count": 2,
     "uniques": 1
   },
   {
-    "referrer": "safe.menlosecurity.com",
-    "count": 2,
+    "referrer": "4pda.to",
+    "count": 1,
     "uniques": 1
   }
 ]
