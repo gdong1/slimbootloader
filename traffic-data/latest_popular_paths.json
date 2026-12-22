@@ -2,26 +2,32 @@
   {
     "path": "/slimbootloader/slimbootloader",
     "title": "Overview",
-    "count": 479,
-    "uniques": 279
+    "count": 507,
+    "uniques": 294
   },
   {
     "path": "/slimbootloader/slimbootloader/pulls",
     "title": "/pulls",
-    "count": 260,
-    "uniques": 47
+    "count": 264,
+    "uniques": 49
   },
   {
     "path": "/slimbootloader/slimbootloader/releases/tag/SBL_26.06",
     "title": "/releases/tag/SBL_26.06",
-    "count": 220,
-    "uniques": 203
+    "count": 228,
+    "uniques": 209
   },
   {
     "path": "/slimbootloader/slimbootloader/releases/tag/SBL_26.12",
     "title": "/releases/tag/SBL_26.12",
-    "count": 141,
-    "uniques": 117
+    "count": 155,
+    "uniques": 131
+  },
+  {
+    "path": "/slimbootloader/slimbootloader/pull/2907",
+    "title": "/pull/2907",
+    "count": 50,
+    "uniques": 6
   },
   {
     "path": "/slimbootloader/slimbootloader/tree/master/Platform",
@@ -36,27 +42,21 @@
     "uniques": 18
   },
   {
-    "path": "/slimbootloader/slimbootloader/pull/2907",
-    "title": "/pull/2907",
-    "count": 47,
-    "uniques": 6
-  },
-  {
     "path": "/slimbootloader/slimbootloader/pull/2908",
     "title": "/pull/2908",
-    "count": 42,
+    "count": 43,
     "uniques": 9
-  },
-  {
-    "path": "/slimbootloader/slimbootloader/releases",
-    "title": "/releases",
-    "count": 38,
-    "uniques": 29
   },
   {
     "path": "/slimbootloader/slimbootloader/pull/2932",
     "title": "/pull/2932",
     "count": 38,
     "uniques": 10
+  },
+  {
+    "path": "/slimbootloader/slimbootloader/releases",
+    "title": "/releases",
+    "count": 37,
+    "uniques": 28
   }
 ]
