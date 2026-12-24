@@ -2,26 +2,26 @@
   {
     "path": "/slimbootloader/slimbootloader",
     "title": "Overview",
-    "count": 503,
-    "uniques": 299
+    "count": 521,
+    "uniques": 313
   },
   {
     "path": "/slimbootloader/slimbootloader/pulls",
     "title": "/pulls",
-    "count": 257,
-    "uniques": 47
+    "count": 258,
+    "uniques": 51
   },
   {
     "path": "/slimbootloader/slimbootloader/releases/tag/SBL_26.06",
     "title": "/releases/tag/SBL_26.06",
-    "count": 231,
-    "uniques": 212
+    "count": 233,
+    "uniques": 214
   },
   {
     "path": "/slimbootloader/slimbootloader/releases/tag/SBL_26.12",
     "title": "/releases/tag/SBL_26.12",
-    "count": 160,
-    "uniques": 134
+    "count": 168,
+    "uniques": 138
   },
   {
     "path": "/slimbootloader/slimbootloader/pull/2907",
@@ -30,22 +30,22 @@
     "uniques": 7
   },
   {
-    "path": "/slimbootloader/slimbootloader/commits/master",
-    "title": "/commits/master",
-    "count": 45,
-    "uniques": 18
-  },
-  {
     "path": "/slimbootloader/slimbootloader/tree/master/Platform",
     "title": "/tree/master/Platform",
-    "count": 43,
-    "uniques": 29
+    "count": 45,
+    "uniques": 31
+  },
+  {
+    "path": "/slimbootloader/slimbootloader/commits/master",
+    "title": "/commits/master",
+    "count": 41,
+    "uniques": 17
   },
   {
     "path": "/slimbootloader/slimbootloader/releases",
     "title": "/releases",
-    "count": 39,
-    "uniques": 29
+    "count": 40,
+    "uniques": 30
   },
   {
     "path": "/slimbootloader/slimbootloader/pull/2908",
@@ -54,9 +54,9 @@
     "uniques": 9
   },
   {
-    "path": "/slimbootloader/slimbootloader/pull/2932",
-    "title": "/pull/2932",
-    "count": 38,
-    "uniques": 10
+    "path": "/slimbootloader/slimbootloader/tree/master",
+    "title": "/tree/master",
+    "count": 37,
+    "uniques": 19
   }
 ]
