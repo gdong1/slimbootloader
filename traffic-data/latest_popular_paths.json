@@ -2,14 +2,8 @@
   {
     "path": "/slimbootloader/slimbootloader",
     "title": "Overview",
-    "count": 521,
-    "uniques": 313
-  },
-  {
-    "path": "/slimbootloader/slimbootloader/pulls",
-    "title": "/pulls",
-    "count": 258,
-    "uniques": 51
+    "count": 525,
+    "uniques": 319
   },
   {
     "path": "/slimbootloader/slimbootloader/releases/tag/SBL_26.06",
@@ -18,45 +12,51 @@
     "uniques": 214
   },
   {
-    "path": "/slimbootloader/slimbootloader/releases/tag/SBL_26.12",
-    "title": "/releases/tag/SBL_26.12",
-    "count": 168,
-    "uniques": 138
+    "path": "/slimbootloader/slimbootloader/pulls",
+    "title": "/pulls",
+    "count": 209,
+    "uniques": 50
   },
   {
-    "path": "/slimbootloader/slimbootloader/pull/2907",
-    "title": "/pull/2907",
-    "count": 49,
-    "uniques": 7
+    "path": "/slimbootloader/slimbootloader/releases/tag/SBL_26.12",
+    "title": "/releases/tag/SBL_26.12",
+    "count": 178,
+    "uniques": 143
   },
   {
     "path": "/slimbootloader/slimbootloader/tree/master/Platform",
     "title": "/tree/master/Platform",
-    "count": 45,
-    "uniques": 31
+    "count": 50,
+    "uniques": 33
   },
   {
-    "path": "/slimbootloader/slimbootloader/commits/master",
-    "title": "/commits/master",
-    "count": 41,
-    "uniques": 17
-  },
-  {
-    "path": "/slimbootloader/slimbootloader/releases",
-    "title": "/releases",
-    "count": 40,
-    "uniques": 30
-  },
-  {
-    "path": "/slimbootloader/slimbootloader/pull/2908",
-    "title": "/pull/2908",
-    "count": 39,
-    "uniques": 9
+    "path": "/slimbootloader/slimbootloader/pull/2907",
+    "title": "/pull/2907",
+    "count": 48,
+    "uniques": 7
   },
   {
     "path": "/slimbootloader/slimbootloader/tree/master",
     "title": "/tree/master",
-    "count": 37,
+    "count": 42,
+    "uniques": 21
+  },
+  {
+    "path": "/slimbootloader/slimbootloader/releases",
+    "title": "/releases",
+    "count": 41,
+    "uniques": 30
+  },
+  {
+    "path": "/slimbootloader/slimbootloader/commits/master",
+    "title": "/commits/master",
+    "count": 40,
     "uniques": 19
+  },
+  {
+    "path": "/slimbootloader/slimbootloader/pull/2908",
+    "title": "/pull/2908",
+    "count": 34,
+    "uniques": 7
   }
 ]

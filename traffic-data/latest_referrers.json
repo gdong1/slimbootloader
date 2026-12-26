@@ -1,18 +1,23 @@
 [
   {
     "referrer": "phoronix.com",
-    "count": 328,
-    "uniques": 291
+    "count": 333,
+    "uniques": 294
   },
   {
     "referrer": "github.com",
-    "count": 150,
-    "uniques": 89
+    "count": 156,
+    "uniques": 88
   },
   {
     "referrer": "Google",
-    "count": 45,
-    "uniques": 39
+    "count": 39,
+    "uniques": 34
+  },
+  {
+    "referrer": "Bing",
+    "count": 19,
+    "uniques": 14
   },
   {
     "referrer": "slimbootloader.github.io",
@@ -20,33 +25,28 @@
     "uniques": 8
   },
   {
-    "referrer": "Bing",
-    "count": 12,
-    "uniques": 8
-  },
-  {
-    "referrer": "linkedin.com",
-    "count": 8,
+    "referrer": "groups.io",
+    "count": 6,
     "uniques": 4
   },
   {
-    "referrer": "groups.io",
-    "count": 5,
+    "referrer": "linkedin.com",
+    "count": 6,
     "uniques": 3
   },
   {
-    "referrer": "yandex.ru",
-    "count": 5,
-    "uniques": 1
-  },
-  {
-    "referrer": "chatgpt.com",
+    "referrer": "hsdes.intel.com",
     "count": 4,
     "uniques": 3
   },
   {
-    "referrer": "safe.menlosecurity.com",
-    "count": 4,
+    "referrer": "tianocore.org",
+    "count": 3,
+    "uniques": 3
+  },
+  {
+    "referrer": "DuckDuckGo",
+    "count": 3,
     "uniques": 2
   }
 ]
