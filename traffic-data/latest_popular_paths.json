@@ -2,7 +2,7 @@
   {
     "path": "/slimbootloader/slimbootloader",
     "title": "Overview",
-    "count": 522,
+    "count": 525,
     "uniques": 323
   },
   {
@@ -14,8 +14,8 @@
   {
     "path": "/slimbootloader/slimbootloader/pulls",
     "title": "/pulls",
-    "count": 200,
-    "uniques": 47
+    "count": 214,
+    "uniques": 51
   },
   {
     "path": "/slimbootloader/slimbootloader/releases/tag/SBL_26.12",
@@ -26,14 +26,14 @@
   {
     "path": "/slimbootloader/slimbootloader/tree/master/Platform",
     "title": "/tree/master/Platform",
-    "count": 46,
-    "uniques": 31
+    "count": 51,
+    "uniques": 32
   },
   {
     "path": "/slimbootloader/slimbootloader/tree/master",
     "title": "/tree/master",
-    "count": 42,
-    "uniques": 21
+    "count": 45,
+    "uniques": 22
   },
   {
     "path": "/slimbootloader/slimbootloader/pull/2907",

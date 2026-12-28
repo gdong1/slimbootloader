@@ -6,8 +6,8 @@
   },
   {
     "referrer": "github.com",
-    "count": 141,
-    "uniques": 80
+    "count": 137,
+    "uniques": 77
   },
   {
     "referrer": "Google",
@@ -16,18 +16,23 @@
   },
   {
     "referrer": "Bing",
-    "count": 20,
-    "uniques": 15
+    "count": 22,
+    "uniques": 16
   },
   {
     "referrer": "slimbootloader.github.io",
-    "count": 16,
-    "uniques": 9
+    "count": 17,
+    "uniques": 10
   },
   {
     "referrer": "groups.io",
     "count": 7,
     "uniques": 5
+  },
+  {
+    "referrer": "DuckDuckGo",
+    "count": 6,
+    "uniques": 3
   },
   {
     "referrer": "linkedin.com",
@@ -38,11 +43,6 @@
     "referrer": "hsdes.intel.com",
     "count": 4,
     "uniques": 3
-  },
-  {
-    "referrer": "DuckDuckGo",
-    "count": 4,
-    "uniques": 2
   },
   {
     "referrer": "tianocore.org",
