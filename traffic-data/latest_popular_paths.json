@@ -2,8 +2,8 @@
   {
     "path": "/slimbootloader/slimbootloader",
     "title": "Overview",
-    "count": 532,
-    "uniques": 326
+    "count": 536,
+    "uniques": 329
   },
   {
     "path": "/slimbootloader/slimbootloader/releases/tag/SBL_26.06",
@@ -14,32 +14,20 @@
   {
     "path": "/slimbootloader/slimbootloader/pulls",
     "title": "/pulls",
-    "count": 220,
+    "count": 202,
     "uniques": 53
   },
   {
     "path": "/slimbootloader/slimbootloader/releases/tag/SBL_26.12",
     "title": "/releases/tag/SBL_26.12",
-    "count": 181,
+    "count": 182,
     "uniques": 146
   },
   {
     "path": "/slimbootloader/slimbootloader/tree/master/Platform",
     "title": "/tree/master/Platform",
-    "count": 51,
-    "uniques": 32
-  },
-  {
-    "path": "/slimbootloader/slimbootloader/tree/master",
-    "title": "/tree/master",
-    "count": 44,
-    "uniques": 21
-  },
-  {
-    "path": "/slimbootloader/slimbootloader/pull/2907",
-    "title": "/pull/2907",
-    "count": 42,
-    "uniques": 6
+    "count": 54,
+    "uniques": 34
   },
   {
     "path": "/slimbootloader/slimbootloader/releases",
@@ -48,15 +36,27 @@
     "uniques": 30
   },
   {
+    "path": "/slimbootloader/slimbootloader/pull/2907",
+    "title": "/pull/2907",
+    "count": 41,
+    "uniques": 6
+  },
+  {
+    "path": "/slimbootloader/slimbootloader/tree/master",
+    "title": "/tree/master",
+    "count": 38,
+    "uniques": 20
+  },
+  {
     "path": "/slimbootloader/slimbootloader/commits/master",
     "title": "/commits/master",
-    "count": 37,
+    "count": 36,
     "uniques": 17
   },
   {
-    "path": "/slimbootloader/slimbootloader/pull/2908",
-    "title": "/pull/2908",
-    "count": 26,
-    "uniques": 4
+    "path": "/slimbootloader/slimbootloader/tree/master/Silicon",
+    "title": "/tree/master/Silicon",
+    "count": 24,
+    "uniques": 16
   }
 ]
