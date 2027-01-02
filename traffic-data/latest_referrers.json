@@ -1,28 +1,28 @@
 [
   {
     "referrer": "phoronix.com",
-    "count": 345,
-    "uniques": 303
+    "count": 306,
+    "uniques": 265
   },
   {
     "referrer": "github.com",
-    "count": 141,
-    "uniques": 76
+    "count": 138,
+    "uniques": 67
   },
   {
     "referrer": "Google",
-    "count": 34,
-    "uniques": 26
+    "count": 32,
+    "uniques": 24
   },
   {
     "referrer": "Bing",
-    "count": 21,
+    "count": 20,
     "uniques": 17
   },
   {
     "referrer": "slimbootloader.github.io",
-    "count": 12,
-    "uniques": 10
+    "count": 11,
+    "uniques": 9
   },
   {
     "referrer": "DuckDuckGo",
@@ -31,7 +31,7 @@
   },
   {
     "referrer": "groups.io",
-    "count": 7,
+    "count": 6,
     "uniques": 5
   },
   {
@@ -45,8 +45,8 @@
     "uniques": 3
   },
   {
-    "referrer": "wiki.ith.intel.com",
+    "referrer": "t.co",
     "count": 2,
-    "uniques": 1
+    "uniques": 2
   }
 ]
